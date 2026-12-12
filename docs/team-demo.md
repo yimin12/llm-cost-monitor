@@ -34,14 +34,14 @@ Team sync setup
   ✓ server at http://127.0.0.1:4017 is healthy
 
 ▸ Step 2/4 — Who are you?
-  ✓ detected signed-in user: yimin huang
+  ✓ detected signed-in user: demo user
 
 ▸ Step 3/4 — Pick (or create) a team
   ✓ team 'team-acme' is new — creating it; you become the first admin
   ✓ membership: (team-acme, 105…884, role=admin, status=active)
 
 ▸ Step 4/4 — Write local settings.json
-  ✓ wrote /Users/yimin/Library/Application Support/llm-cost-monitor/settings.json
+  ✓ wrote /Users/me/Library/Application Support/llm-cost-monitor/settings.json
   ✓    teamSync.enabled = true
   ✓    teamSync.teamId  = team-acme
   ✓    teamSync.serverUrl = http://127.0.0.1:4017
