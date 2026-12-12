@@ -356,7 +356,7 @@ No new native modules. Survives the `pg` driver's pure-JS install cleanly.
 **Signed in:**
 
 ```
-[ avatar ] hymlaucs@gmail.com                 [ ↻ refresh ]  [ ⋯ ]
+[ avatar ] you@example.com                 [ ↻ refresh ]  [ ⋯ ]
 ```
 
 `⋯` opens a tiny menu with "Sign out".
@@ -411,7 +411,7 @@ End state: `npm run dev` shows a "Sign in" button that does nothing yet.
 - `src/main/auth/id-token-verify.ts` — `jose` against Google JWKS (30 LOC)
 - Tests: PKCE math against RFC 7636 vectors; ID token verification with mocked JWKS
 
-End state: clicking "Sign in" opens the system browser, you sign in, the dropdown header swaps to "hymlaucs@gmail.com" + avatar.
+End state: clicking "Sign in" opens the system browser, you sign in, the dropdown header swaps to "you@example.com" + avatar.
 
 ### Slice A4 — Storage + state plumbing
 
@@ -472,7 +472,7 @@ I'll guide you. You log in and click; I'll watch the screenshots if you want to 
    - User Type: **External** (any Google account can sign in; "Internal" requires a Workspace).
    - App name: `llm-cost-monitor`. User support email: yours.
    - **Scopes:** add `openid`, `email`, `profile`. (You'll see them under the "Non-sensitive scopes" tab — that's the whole point of staying off the verification gate.)
-   - **Test users:** add `hymlaucs@gmail.com`.
+   - **Test users:** add `you@example.com`.
    - Save. Status will be "Testing". You can stay here forever for personal use.
 5. **APIs & Services → Credentials → Create Credentials → OAuth client ID.**
    - Application type: **Desktop app**.

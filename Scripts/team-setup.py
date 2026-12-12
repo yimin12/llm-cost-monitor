@@ -14,7 +14,7 @@ that are done.
 
 Usage:
   Scripts/team-setup.py                              # interactive
-  Scripts/team-setup.py --server http://192.168.0.108:4017 --team my-team
+  Scripts/team-setup.py --server http://192.168.1.10:4017 --team my-team
 
 Flags:
   --server URL    team-sync server (default: http://127.0.0.1:4017)

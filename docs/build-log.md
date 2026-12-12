@@ -135,7 +135,7 @@ User created a **Desktop**-type OAuth client in GCP Console (client_id
   dropdown header so a tray-only app has an obvious quit action
 
 **Live-validated via runtime monitor events:**
-- `auth: signed in as hymlaucs@gmail.com` — full OAuth round-trip
+- `auth: signed in as you@example.com` — full OAuth round-trip
 - `auth: signed out` — Keychain file deleted + `auth_user.is_active`
   flipped to FALSE
 - `npm run smoke:auth` — PKCE / env-load / loopback / /authorize URL /
